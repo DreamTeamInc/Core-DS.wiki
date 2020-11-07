@@ -1,8 +1,9 @@
 Здесь будет информация о результатах проведённых исследований и описание моделей, которые будут находится в мастере по окончанию работы над проектом.
 
-Содержание:
+Начальные исследования:
 1. [EDA](https://github.com/DreamTeamInc/Core-DS/wiki/EDA)
 2. [Descriptors](https://github.com/DreamTeamInc/Core-DS/wiki/Descriptors)
+3. [Metrics](https://github.com/DreamTeamInc/Core-DS/wiki/Segmentation-metrics)
 
 Работа с ультрафиолетовыми изображениями керна:
 1. [Классификация изображений](https://github.com/DreamTeamInc/Core-DS/wiki/Классификация-изображений-в-ультрафиолете)
