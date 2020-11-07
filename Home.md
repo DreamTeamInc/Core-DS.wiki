@@ -5,6 +5,6 @@
 2. [Descriptors](https://github.com/DreamTeamInc/Core-DS/wiki/Descriptors)
 
 Работа с ультрафиолетовыми изображениями керна:
-1.[Классификация изображений](https://github.com/DreamTeamInc/Core-DS/wiki/Классификация-изображений-в-ультрафиолете)
-2.[Сегментация изображений](https://github.com/DreamTeamInc/Core-DS/wiki/Сегментация-изображений-в-ультрафиолете)
-3.[Обертка в модель и внедрение](https://github.com/DreamTeamInc/Core-DS/wiki/Обертка-и-внедрение-модели-машинного-обучения-для-ультрафиолетовых-изображений)
+1. [Классификация изображений](https://github.com/DreamTeamInc/Core-DS/wiki/Классификация-изображений-в-ультрафиолете)
+2. [Сегментация изображений](https://github.com/DreamTeamInc/Core-DS/wiki/Сегментация-изображений-в-ультрафиолете)
+3. [Обертка в модель и внедрение](https://github.com/DreamTeamInc/Core-DS/wiki/Обертка-и-внедрение-модели-машинного-обучения-для-ультрафиолетовых-изображений)
